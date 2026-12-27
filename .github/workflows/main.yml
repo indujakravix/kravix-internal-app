@@ -12,4 +12,4 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Print Hello
-        run: echo "CI Pipeline Running"
+        run:  echo "Day 16 CI/CD Practice Completed"
